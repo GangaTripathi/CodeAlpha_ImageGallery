@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Wanderlust Gallery</h1>
+    <p>A small collection of places I'd like to visit someday.</p>
+  </header>
+
+  <!-- Category filter buttons -->
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="travel">Travel</button>
+  </div>
+
+  <!-- Gallery grid -->
+  <main class="gallery" id="gallery">
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1015/600/450" alt="Mountain river" loading="lazy">
+      <div class="overlay"><span>Mountain River</span></div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1031/600/450" alt="City skyline" loading="lazy">
+      <div class="overlay"><span>City Skyline</span></div>
+    </div>
+    <div class="gallery-item" data-category="travel">
+      <img src="https://picsum.photos/id/1011/600/450" alt="Road trip" loading="lazy">
+      <div class="overlay"><span>Open Road</span></div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1043/600/450" alt="Forest path" loading="lazy">
+      <div class="overlay"><span>Forest Path</span></div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1024/600/450" alt="Street view" loading="lazy">
+      <div class="overlay"><span>Street View</span></div>
+    </div>
+    <div class="gallery-item" data-category="travel">
+      <img src="https://picsum.photos/id/1018/600/450" alt="Lake view" loading="lazy">
+      <div class="overlay"><span>Lakeside</span></div>
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1036/600/450" alt="Hills" loading="lazy">
+      <div class="overlay"><span>Rolling Hills</span></div>
+    </div>
+    <div class="gallery-item" data-category="travel">
+      <img src="https://picsum.photos/id/1041/600/450" alt="Old town" loading="lazy">
+      <div class="overlay"><span>Old Town</span></div>
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1048/600/450" alt="Bridge at night" loading="lazy">
+      <div class="overlay"><span>Night Bridge</span></div>
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-nav prev" id="prevBtn">&#10094;</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox-nav next" id="nextBtn">&#10095;</button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
